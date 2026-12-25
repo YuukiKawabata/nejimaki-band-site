@@ -1,0 +1,9 @@
+:root{color-scheme:light}*{box-sizing:border-box}
+body{margin:0;background:#fff6e4;color:#33231c;font:17px/1.9 "Hiragino Sans",system-ui,sans-serif}
+header{background:linear-gradient(#7a1424,#2a1238);color:#fff4dc;padding:44px 24px 36px;text-align:center;border-bottom:5px solid #d9a441}
+header img{width:112px;height:112px;border-radius:26px}
+h1{font:700 32px/1.4 "Hiragino Maru Gothic ProN",ui-rounded,system-ui,sans-serif;margin:14px 0 0}header p{margin:4px 0 0;color:#ffcf5a}
+main{max-width:680px;margin:auto;padding:20px 24px}h2{font:700 21px/1.5 "Hiragino Maru Gothic ProN",ui-rounded,system-ui,sans-serif;margin:36px 0 8px;border-bottom:2px solid #e8cf9b;padding-bottom:4px}
+a{color:#a3231c}dt{font-weight:700;margin-top:14px}dd{margin:0}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid #dcc391;padding:8px;text-align:left;vertical-align:top}
+footer{text-align:center;padding:28px 24px 48px;font-size:14px}
